@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 760px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.mood-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.mood-btn, #saveBtn, #clearBtn {
+    padding: 12px 16px;
+    font-size: 15px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #2563eb;
+    color: white;
+}
+
+.mood-btn:hover, #saveBtn:hover, #clearBtn:hover {
+    opacity: 0.92;
+}
+
+.selected {
+    background-color: #16a34a;
+    transform: scale(1.04);
+}
+
+textarea {
+    width: 100%;
+    min-height: 110px;
+    padding: 12px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    resize: vertical;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+#clearBtn {
+    background-color: #dc2626;
+}
+
+#message {
+    text-align: center;
+    font-weight: bold;
+    min-height: 24px;
+    color: #374151;
+    margin-bottom: 20px;
+}
+
+#moodList {
+    padding: 0;
+}
+
+.entry {
+    list-style: none;
+    background-color: #e5e7eb;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 12px;
+}
+
+.entry strong {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.happy-border {
+    border-left: 6px solid #22c55e;
+}
+
+.okay-border {
+    border-left: 6px solid #eab308;
+}
+
+.sad-border {
+    border-left: 6px solid #3b82f6;
+}
+
+.stressed-border {
+    border-left: 6px solid #ef4444;
+}
+
+.excited-border {
+    border-left: 6px solid #a855f7;
+}
